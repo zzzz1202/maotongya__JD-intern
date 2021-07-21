@@ -1,0 +1,18 @@
+$schema: Dialog
+
+对话:
+  标题: 报名
+
+  人物列表:
+    - 姓名: Anan
+      地址: https://res.pandateacher.com/7L1U359L1624089309732.png
+
+    - 姓名: 科科
+      地址: https://static.cleword.cn/images/FUHLRxPJ5CAI1jzxPsAMD.png
+
+    - 姓名: 南南
+      地址: https://static.cleword.cn/images/maLAmUkwmF31m8Z3zfB6z.png
+
+  内容:
+      - 内嵌:
+          链接: https://static.cleword.cn/images/maLAmUkwmF31m8Z3zfB6z.png
