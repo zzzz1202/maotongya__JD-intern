@@ -83,6 +83,10 @@ $schema: Dialog
         谁: Anan
         说:  
         - 你没听错，我们就是要写课！你现在正在阅读的内容，就是我们写出来的，这就是我们课程创作的形式哦～
+        - 这是我们公司新人培训的课程内容👇
+        
+    - 内嵌:
+       链接: https://static.cleword.cn/videos/z8t8K9QL69MmFJnxFGvGV.mp4
            
     - 发言:
         谁: 律律
