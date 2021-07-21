@@ -1,40 +1,17 @@
 $schema: Dialog
 
 对话:
-  标题: 技术市场
+  标题: 招聘内容
 
-  大纲列表:
-    - 标题: 1. 市场与技术市场的概念
-      等级: 1
-    - 标题: 2. 技术市场的形成与发展
-      等级: 1
-    - 标题: 3. 技术市场的功能
-      等级: 1
-    - 标题: 4. 技术市场的构成要素
-      等级: 1
-    - 标题: 5. 技术市场的资源体系
-      等级: 1
-    - 标题: 6. 小结与练习
-      等级: 1
 
   人物列表:
-    - 姓名: 南小科
-      地址: https://static.cleword.cn/images/m04QyJIf1Lni1aV8eA2DC.png
-
-    - 姓名: 小侯老师
-      地址: https://res.pandateacher.com/78X5OQVP1625189178797.png
-
-    - 姓名: Anan
+    - 姓名: 毛毛
       方向: right
       地址: https://static.cleword.cn/images/Ttn19HvT0T24lXIltUdL5.png
 
     - 姓名: Tom
       方向: right
       地址: https://static.cleword.cn/images/8lbsIaxFZDQZKBZG3Cj4S.png
-
-    - 姓名: 卢卡教授
-      方向: right
-      地址: https://static.cleword.cn/images/3Vr2O1N04WTYxp39C6vFh.png
 
     - 姓名: 律律
       方向: right
