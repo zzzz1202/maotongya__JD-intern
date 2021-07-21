@@ -1,0 +1,42 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 技术市场导入
+
+  内容:
+    - 图文:
+        图片: https://res.pandateacher.com/J8CHE3U81624284876732.png
+        文本: |
+          ## 欢迎来到
+          ## 「技术经纪人」在线课堂！
+          Hi! Future Technology Manager！
+          <点击屏幕进入下一页>
+
+   
+
+    - 图文:
+        图片: https://static.cleword.cn/images/7MIlFzDnZUIW0ofW-dTP_.png
+        文本: |
+          ## 技术经纪人是什么？
+          What is technology manager?
+
+    - 图文:
+        图片: https://static.cleword.cn/images/hYhaTKBuLzfs4pRbXQA5g.png
+        文本: |
+          ## 有哪些课程？
+          What can you learn ?
+
+    - 图文:
+        图片: https://static.cleword.cn/images/rMi4-d3FjHQksbOQYuiYs.png
+        文本: |
+          ## 可以从培训中获得什么？
+          What can you get from the training?
+
+    - 文本: |
+          # 马上为你揭晓~
+
+          
+    - 跳转: 课程介绍
+    
+    
+    

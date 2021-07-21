@@ -1,0 +1,72 @@
+$schema: Dialog
+
+对话:
+  标题: 报名
+
+  人物列表:
+    - 姓名: 南小科
+      地址: https://res.pandateacher.com/7L1U359L1624089309732.png
+
+    - 姓名: 科科
+      地址: https://static.cleword.cn/images/FUHLRxPJ5CAI1jzxPsAMD.png
+
+    - 姓名: 南南
+      地址: https://static.cleword.cn/images/maLAmUkwmF31m8Z3zfB6z.png
+
+  内容:
+    - 发言:
+        谁: 南南
+        说:   
+        - 关于课程相关的问题，可以联系老师咨询详情。
+        - |
+          - 熊老师（手机：13537866581） 
+          - 曾老师（手机：18948187374）
+          - 可以扫码添加老师的微信👇
+        
+    - 图片:
+        地址: https://res.pandateacher.com/1VANQKOB1624369331023.png
+
+    - 发言:
+        谁: 南南
+        说:   
+        - |
+          ### 报名方式1
+          - 填写报名表👇
+
+    - 内嵌:
+        链接: https://docs.forchange.cn/forms/25q5MZvB5of2DKqD/fill
+
+    - 发言:
+        谁: 南南
+        说:  
+        - |
+          ### 报名方式2
+          - 手机微信扫码报名👇
+
+    - 图片:
+        地址: https://res.pandateacher.com/JV46V6W91624409399316.png
+        
+    - 单选:
+        选项:
+          - 好的。谢谢老师。
+          
+    - 单选:
+        选项:
+          - 我想重新看一遍
+          - 我想体验在线课程
+
+    - 匹配:
+        - 模式: 我想重新看一遍
+          内容:           
+            - 跳转: main
+            
+        - 模式: 我想体验在线课程
+          内容:           
+            - 跳转: 技术市场
+
+
+    
+
+
+
+
