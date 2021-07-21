@@ -83,10 +83,10 @@ $schema: Dialog
         谁: Anan
         说:  
         - 你没听错，我们就是要写课！你现在正在阅读的内容，就是我们写出来的，这就是我们课程创作的形式哦～
-        - 这是我们公司新人培训的课程内容👇
+        - 咱们还有各种主题的交互课程，看看下面👇
         
     - 内嵌:
-       链接: https://static.cleword.cn/videos/z8t8K9QL69MmFJnxFGvGV.mp4
+       链接: https://static.cleword.cn/images/4Ul0p0hxKOv8wclGO46KG.gif
            
     - 发言:
         谁: 律律
@@ -235,7 +235,15 @@ $schema: Dialog
         路径: 03风变视频
         标题: 公司内部
         描述: 通过一个视频，了解风变内部长啥样？
-       
+    
+    - 发言: 
+          谁: Anan
+          说: 
+          - 你也可以进入风变官网看看，进行更详细的了解。
+          
+    - 内嵌:
+       链接: https://www.forchange.cn/
+                
     
     - 发言: 
         谁: Anan
