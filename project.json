@@ -1,6 +1,6 @@
 {
   "name": "课程开发实习生招聘",
-  "description": "",
+  "description": "招聘",
   "version": "1.1.40",
   "main": "main",
   "input": "src",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
   },
-  "cover": "https://static.cleword.cn/images/_cWWhF8LJVkkCfFVViYca.png"
+  "cover": "https://static.cleword.cn/images/WHnDCOwsDA49R1SE0QXG3.png"
 }
