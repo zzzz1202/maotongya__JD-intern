@@ -14,5 +14,7 @@ $schema: Dialog
       地址: https://static.cleword.cn/images/maLAmUkwmF31m8Z3zfB6z.png
 
   内容:
-      - 内嵌:
-          链接: https://static.cleword.cn/images/maLAmUkwmF31m8Z3zfB6z.png
+    - Iframe:
+        url: https://player.bilibili.com/player.html?aid=206811455&bvid=BV18h411r7C1&cid=374147577&page=1
+        
+        
