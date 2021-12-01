@@ -17,20 +17,9 @@ $schema: Dialog
     - 发言:
         谁: Anan
         说:   
-        - 可以直接发送简历到项目负责人的邮箱哦，邮箱地址如下～
+        - 可以直接发送简历到HR的邮箱哦，邮箱地址如下～
         - |
            #### 邮箱地址📮
-           maotongya@forchange.tech 
-        
-    - 发言:
-        谁: Anan
-        说: 
-        - 你也可以直接添加项目负责人的微信哦，有问题直接沟通，我们都很nice！
-        - |
-            ### 微信二维码
-            - 保存下面二维码，通过微信扫码添加即可👇
-
-    - 图片:
-        地址: https://static.cleword.cn/images/yEc8dY-iyEHVdhJDEXKMg.png
+           zengwenshan@forchange.tech
         
     
